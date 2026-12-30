@@ -6,9 +6,9 @@ Mornye 앱용 한국 음악 스트리밍 메타데이터 익스텐션 모음입�
 
 | 익스텐션 | 버전 | 설명 |
 | --- | --- | --- |
-| Bugs Music | 2.5.9 | 벅스뮤직 메타데이터 프로바이더 |
-| Melon Music | 2.5.9 | 멜론 메타데이터 프로바이더 |
-| Genie Music | 2.5.9 | 지니뮤직 메타데이터 프로바이더 |
+| Bugs Music | 2.5.10 | 벅스뮤직 메타데이터 프로바이더 |
+| Melon Music | 2.5.10 | 멜론 메타데이터 프로바이더 |
+| Genie Music | 2.5.10 | 지니뮤직 메타데이터 프로바이더 |
 
 ## 설치 방법
 
@@ -34,6 +34,8 @@ https://raw.githubusercontent.com/ldw0403-netizen/K-Music/main/registry.json
 **핸드오프 네임 클린업** 아티스트명의 라틴 괄호 접미사 제거(`소연 (SOYEON)` → `소연`), 제목의 조사 앞 띄어쓰기 정리 등 다운로드 소스 이름 검색 성공률을 높입니다.
 
 ## 버전 히스토리
+
+**2.5.10** (2026-12-30) 일간차트 점검(멜론·지니 TOP100, 벅스는 점검 쪽 안티봇 차단으로 확인 불가·실기기 판정 기준) — 별칭 없고 Deezer 한글 검색으로 닿지 않던 13곡에 영문 등록명·ISRC·deezer_id 대조 후 제목 별칭 추가: 만찬가↔Bansanka(태연), 캐치 캐치↔Catch Catch(YENA), 봄 내음보다 너를↔A Letter For You(김나영), 모르시나요↔Don't you know(조째즈), 다정히 내 이름을 부르면↔If you lovingly call my name(경서예지), 이 밤을 빌려 말해요↔Borrow your night(PLAVE), 로맨틱 겨울↔Romantic winter(김진표), 어른↔Grown Ups(Sondia), 갑자기↔Suddenly(아이오아이), 뛰어↔JUMP(BLACKPINK), 생각을 멈추다 보면↔When I stop thinking(최유리), 첫눈처럼 너에게 가겠다↔I Will Go To You Like the First Snow(에일리), 눈사람↔The Snowman(정승환). 아티스트 별칭 조째즈/ZO ZAZZ·김진표/Kim Jin Pyo·김나영/Kim Na Young·경서예지/GyeongseoYeji 추가.
 
 **2.5.9** (2026-12-29) 일간차트 신규 실패 곡 성시경 〈사랑이 눈에 보이는 것보다 가까이 있음〉 — 영문 등록명 Love is closer than it appears(2026-12-24 싱글, ISRC KRA382605220, deezer 4486788852), Deezer 한글 검색 0건이라 한글 다리가 닿지 못했다. 제목 별칭 추가.
 
