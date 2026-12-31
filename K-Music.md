@@ -6,9 +6,9 @@ Mornye 앱용 한국 음악 스트리밍 메타데이터 익스텐션 모음입�
 
 | 익스텐션 | 버전 | 설명 |
 | --- | --- | --- |
-| Bugs Music | 2.5.11 | 벅스뮤직 메타데이터 프로바이더 |
-| Melon Music | 2.5.11 | 멜론 메타데이터 프로바이더 |
-| Genie Music | 2.5.11 | 지니뮤직 메타데이터 프로바이더 |
+| Bugs Music | 2.5.12 | 벅스뮤직 메타데이터 프로바이더 |
+| Melon Music | 2.5.12 | 멜론 메타데이터 프로바이더 |
+| Genie Music | 2.5.12 | 지니뮤직 메타데이터 프로바이더 |
 
 ## 설치 방법
 
@@ -34,6 +34,8 @@ https://raw.githubusercontent.com/ldw0403-netizen/K-Music/main/registry.json
 **핸드오프 네임 클린업** 아티스트명의 라틴 괄호 접미사 제거(`소연 (SOYEON)` → `소연`), 제목의 조사 앞 띄어쓰기 정리 등 다운로드 소스 이름 검색 성공률을 높입니다.
 
 ## 버전 히스토리
+
+**2.5.12** (2026-12-31) 일간차트 점검(벅스·멜론·지니 TOP100 수집, 벅스는 재시도 끝에 수집) — 별칭 없고 Deezer 한글 검색으로 닿지 않던 2곡에 제목 별칭 추가: 백화요란↔Inside Out(RESCENE, deezer 4380852681, ISRC KRMIM2658264), 여름아 부탁해↔Please Summer!(BOL4, Deezer 미등록·iTunes US 영문 등록 확인). 신규 진입 미장센·눈물이 나·어땠을까는 Deezer 한글 검색으로 정곡에 닿아 별칭 불필요. 헤어지지 말해요·Don't you know는 식별자 채움·소스 쪽 잔류로 패치하지 않음.
 
 **2.5.11** (2026-12-31) 멜론 일간 TOP100 실기기 실패(Paused 7곡) 대조 — 별칭 부재 4곡에 제목 별칭 추가: 순간을 영원처럼↔Eternal Moment(임영웅), 비 오는 새벽 소리↔Sound of a Rainy Dawn(민희), 청혼하지 않을 이유를 못 찾았어↔Propose(이무진), 너의 모든 순간↔Every moment of you(성시경). 아티스트 별칭 민희/MINHUI 추가. 헤어지지 말해요·Don't you know(모르시나요)·When it snows(눈이 오잖아 영문판)는 식별자 채움 상태로 잔류해 소스 쪽으로 분류, 패치하지 않음.
 
